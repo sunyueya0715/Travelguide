@@ -1,4 +1,4 @@
-# 🇨🇳 China Travel Guide
+# Local Travel Guide
 
 Welcome to **WonderChina** – Your authentic guide to exploring China through real travel experiences!
 
