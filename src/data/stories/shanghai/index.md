@@ -1,27 +1,26 @@
 ---
-title: Shanghai Municipality
-description: Where East meets West in China's most cosmopolitan metropolis
-heroImage: ./shanghai-hero.jpg
-location: Shanghai Municipality, China
-order: 2
-featured: true
-date: 2024-02-20
+title: HongKong and Macau in Spring festival 
+description: Zhang and Sun's trips
+
+
 ---
 
-## 🌃 The Pearl of the Orient
+## 🌃 2.17 ShenZhen BaoAn Airport
 
-Shanghai captivated me from the moment I first saw its iconic skyline from the Bund. This city is pure magic - a place where colonial architecture stands shoulder to shoulder with futuristic skyscrapers, where traditional tea houses neighbor trendy cocktail bars, and where the past and future coexist in perfect harmony.
+- Time:13.40-16.20 宝安机场T3航站楼  
+- Next station：陶陶居(卓悦中心店)--广式早茶  
+- Recommended cuisines:虾饺，红米肠，凤爪...
 
-## 🏙️ The Bund: A Walk Through History
 
-My favorite time on the Bund is during the blue hour, just as the sun sets and the city lights begin to twinkle. The historic European buildings along the waterfront tell stories of Shanghai's international past, while across the Huangpu River, the Pudong skyline represents China's economic miracle.
+## 🏙️ 2.18 HongKong：the first day
+- Time: 11.00-11.30 油麻地警署光影展（提前十分钟到油麻地）  
+- Time:12.00-1.00 Jollibee(炸鸡套餐)   
+- Location：旺角E2（观塘线）买镜头（佳能18-150mm）--提前换好4000块钱现金！！  
+- Time:买完相机坐地铁去K11，看星光大道（手掌印、麦兜..）往海港城方向走，坐天星小轮到对面看小电视机和紫荆广场--到达紫荆广场附近等待八点的烟花（买点吃的带上可以坐地上的纸or袋子，大约5.30到达看烟花位置坐下野餐等待烟花！）  
 
-**Perfect photo spots:**
-- Chen Yi Square for classic skyline shots
-- Waibaidu Bridge for vintage architecture
-- Shanghai Tower observation deck for bird's eye views
 
-## 🏮 French Concession: European Elegance
+## 🏮 2.19 HongKong the second day
+- routine:坐railway（东铁线）到金钟，坐公交到浅水湾和赤柱，午餐吃炒米粉和打泡饭，下午四点左右返回中环--逛中环街市、donki买点零食---坐中环上山电梯体验--到大馆参观--bakehouse方向走--粉色涂鸦墙--往卑利街city--辉煌唱片--晚餐
 
 Wandering through the tree-lined streets of the French Concession feels like stepping into a different world. The area's charming cafes, boutique shops, and art galleries housed in restored colonial buildings create an atmosphere that's uniquely Shanghai.
 
